@@ -1,0 +1,2 @@
+Package name: com.streambox.iptv
+This is a native Android Gradle project. If APK Builder asks for a package name, enter the value above. If the tool only accepts ZIPs containing root index.html or Android overlay assets and does not compile Java/Gradle projects, build this project with the included GitHub Actions workflow instead.
